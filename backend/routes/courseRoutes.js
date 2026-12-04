@@ -1,0 +1,21 @@
+import { Router } from 'express';
+import { createCourse, deleteCourse, getCourse, listCourses, updateCourse } from '../controllers/courseController.js';
+import { createLesson, createQuiz, deleteLesson, deleteQuiz, listLessons, listQuizzes, updateLesson, updateQuiz } from '../controllers/learningController.js';
+import { protect, optionalProtect, allowRoles } from '../middleware/auth.js';
+import { requireCourseAccess } from '../middleware/courseAccess.js';
+
+const router = Router();
+router.get('/', listCourses);
+router.post('/', protect, allowRoles('ADMIN'), createCourse);
+router.get('/:courseId', optionalProtect, getCourse);
+router.put('/:courseId', protect, allowRoles('ADMIN'), updateCourse);
+router.delete('/:courseId', protect, allowRoles('ADMIN'), deleteCourse);
+router.get('/:courseId/lessons', protect, requireCourseAccess, listLessons);
+router.post('/:courseId/lessons', protect, allowRoles('ADMIN'), requireCourseAccess, createLesson);
+router.put('/:courseId/lessons/:lessonId', protect, allowRoles('ADMIN'), requireCourseAccess, updateLesson);
+router.delete('/:courseId/lessons/:lessonId', protect, allowRoles('ADMIN'), requireCourseAccess, deleteLesson);
+router.get('/:courseId/quizzes', protect, requireCourseAccess, listQuizzes);
+router.post('/:courseId/quizzes', protect, allowRoles('ADMIN'), requireCourseAccess, createQuiz);
+router.put('/:courseId/quizzes/:quizId', protect, allowRoles('ADMIN'), requireCourseAccess, updateQuiz);
+router.delete('/:courseId/quizzes/:quizId', protect, allowRoles('ADMIN'), requireCourseAccess, deleteQuiz);
+export default router;
