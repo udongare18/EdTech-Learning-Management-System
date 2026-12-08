@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="20" y1="5" x2="615" y2="347" gradientUnits="userSpaceOnUse"><stop stop-color="#343525"/><stop offset="1" stop-color="#625B2D"/></linearGradient><linearGradient id="tile" x1="132" y1="80" x2="288" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE57A"/><stop offset="1" stop-color="#F2B938"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="557" cy="64" r="119" fill="#FFF0AA" fill-opacity=".08"/><path d="M0 303c112-67 190 44 311-14 121-59 214-80 329-28" stroke="#FFF3C0" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="134" y="77" width="172" height="172" rx="26" fill="url(#tile)"/>
+  <path d="M250 123v88c0 23-13 35-36 35-18 0-30-8-37-23l21-13c4 8 8 12 15 12 8 0 12-4 12-14v-85h25Zm24 101 19-12c6 10 13 15 23 15 9 0 14-4 14-10 0-7-5-10-16-15l-6-3c-18-8-30-18-30-39 0-19 14-33 37-33 16 0 27 6 36 21l-19 12c-4-7-9-11-17-11-7 0-11 4-11 9 0 7 4 10 15 15l6 3c22 9 33 19 33 40 0 22-17 35-40 35-22 0-37-10-44-27Z" fill="#3E391B"/>
+  <text x="351" y="143" fill="#FFF9E5" font-family="Arial,sans-serif" font-size="35" font-weight="700">JavaScript</text>
+  <text x="353" y="177" fill="#E6DFAE" font-family="Arial,sans-serif" font-size="18">Code for the web</text>
+  <path d="M353 206h187" stroke="#F1E6A9" stroke-opacity=".42"/>
+  <text x="353" y="241" fill="#F9F4D5" font-family="Consolas,monospace" font-size="16">const ideas = [];</text>
+</svg>

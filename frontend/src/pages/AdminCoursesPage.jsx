@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import api, { getErrorMessage } from '../services/api.js';
+import CourseThumbnail from '../components/CourseThumbnail.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 import Icon from '../components/Icon.jsx';
 import Loading from '../components/Loading.jsx';
@@ -166,6 +167,7 @@ export default function AdminCoursesPage() {
 
 function AdminCourseCard({ course, onEdit, onDelete }) {
   return <article className="admin-course-card">
+    <CourseThumbnail course={course} className="admin-course-thumbnail" />
     <div className="course-card-topline"><span className="category-tag">{course.category}</span><span className={`status-badge ${course.published ? 'published' : 'draft'}`}>{course.published ? 'Published' : 'Draft'}</span></div>
     <h3>{course.title}</h3>
     <p>{course.description}</p>

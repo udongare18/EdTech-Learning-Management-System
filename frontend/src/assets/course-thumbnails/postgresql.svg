@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="30" y1="22" x2="602" y2="341" gradientUnits="userSpaceOnUse"><stop stop-color="#183A61"/><stop offset="1" stop-color="#326B9A"/></linearGradient><linearGradient id="db" x1="132" y1="83" x2="280" y2="282" gradientUnits="userSpaceOnUse"><stop stop-color="#90C4ED"/><stop offset="1" stop-color="#4E91C5"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="555" cy="72" r="116" fill="#D6EDFF" fill-opacity=".08"/><path d="M0 302c107-67 188 42 307-12 119-54 211-81 333-22" stroke="#CBE8FF" stroke-opacity=".12" stroke-width="2"/>
+  <ellipse cx="204" cy="106" rx="77" ry="29" fill="#C0E1F7"/><path d="M127 106v134c0 16 34 29 77 29s77-13 77-29V106" fill="url(#db)"/><path d="M127 151c0 16 34 29 77 29s77-13 77-29m-154 43c0 16 34 29 77 29s77-13 77-29" stroke="#E5F4FF" stroke-opacity=".75" stroke-width="5"/><path d="M159 106c19-14 71-14 90 0" stroke="#fff" stroke-opacity=".6" stroke-width="4"/>
+  <text x="330" y="143" fill="#F5FAFF" font-family="Arial,sans-serif" font-size="27" font-weight="700">SQL + PostgreSQL</text>
+  <text x="332" y="177" fill="#D5E9F8" font-family="Arial,sans-serif" font-size="18">Query and model data</text>
+  <path d="M332 206h213" stroke="#C0DFF5" stroke-opacity=".42"/>
+  <text x="332" y="241" fill="#E7F4FC" font-family="Consolas,monospace" font-size="16">SELECT * FROM skills</text>
+</svg>

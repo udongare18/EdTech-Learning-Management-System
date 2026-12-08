@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="24" y1="10" x2="614" y2="342" gradientUnits="userSpaceOnUse"><stop stop-color="#123D51"/><stop offset="1" stop-color="#176E82"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="552" cy="65" r="112" fill="#B7F2FF" fill-opacity=".07"/>
+  <g stroke="#8DEAFF" stroke-width="5"><ellipse cx="217" cy="181" rx="101" ry="38"/><ellipse cx="217" cy="181" rx="101" ry="38" transform="rotate(60 217 181)"/><ellipse cx="217" cy="181" rx="101" ry="38" transform="rotate(120 217 181)"/></g>
+  <circle cx="217" cy="181" r="13" fill="#C7F6FF"/><circle cx="217" cy="181" r="5" fill="#176E82"/>
+  <text x="379" y="145" fill="#F2FCFF" font-family="Arial,sans-serif" font-size="37" font-weight="700">React.js</text>
+  <text x="381" y="179" fill="#C9EAF1" font-family="Arial,sans-serif" font-size="18">Modern frontend</text>
+  <path d="M381 208h175" stroke="#9DE8F3" stroke-opacity=".42"/>
+  <text x="381" y="243" fill="#E2F8FC" font-family="Consolas,monospace" font-size="16">&lt;Build interfaces /&gt;</text>
+</svg>

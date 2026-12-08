@@ -19,6 +19,7 @@ export function AuthProvider({ children }) {
 
   const value = useMemo(() => ({
     user, loading,
+    
     async login(credentials) {
       const { data } = await api.post('/auth/login', credentials);
       localStorage.setItem('lms-token', data.token);

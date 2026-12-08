@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="23" y1="4" x2="620" y2="359" gradientUnits="userSpaceOnUse"><stop stop-color="#1F5145"/><stop offset="1" stop-color="#397D68"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="549" cy="63" r="118" fill="#E2F5EA" fill-opacity=".08"/><circle cx="566" cy="293" r="149" stroke="#DAF3E2" stroke-opacity=".15"/>
+  <rect x="125" y="83" width="174" height="150" rx="18" stroke="#BDE8CA" stroke-opacity=".72" stroke-width="3"/>
+  <path d="M125 119h174" stroke="#BDE8CA" stroke-opacity=".5" stroke-width="3"/>
+  <circle cx="148" cy="101" r="5" fill="#F4D17A"/><circle cx="166" cy="101" r="5" fill="#A4DBB3"/><circle cx="184" cy="101" r="5" fill="#D3E5DE"/>
+  <path d="m171 152-21 17 21 17m82-34 21 17-21 17m-28-24-14 48" stroke="#D8F5E0" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <text x="346" y="144" fill="#F6FFF8" font-family="Arial,sans-serif" font-size="31" font-weight="700">Tech skills</text>
+  <text x="348" y="178" fill="#D2EBDD" font-family="Arial,sans-serif" font-size="18">Learn by building</text>
+  <path d="M348 207h178" stroke="#C5EBD1" stroke-opacity=".42"/>
+  <text x="348" y="242" fill="#EAF8EE" font-family="Consolas,monospace" font-size="16">&lt;new skills /&gt;</text>
+</svg>

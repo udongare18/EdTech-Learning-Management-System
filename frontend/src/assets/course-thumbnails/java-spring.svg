@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="32" y1="5" x2="611" y2="354" gradientUnits="userSpaceOnUse"><stop stop-color="#48332A"/><stop offset="1" stop-color="#895038"/></linearGradient><linearGradient id="cup" x1="124" y1="158" x2="292" y2="271" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB56F"/><stop offset="1" stop-color="#EC6B3C"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="557" cy="61" r="123" fill="#FFE5C8" fill-opacity=".08"/><path d="M0 291c106-72 176 69 291 11 106-53 220-98 349-23" stroke="#FFE4CE" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M145 157h151l-16 109c-2 14-14 24-28 24h-63c-14 0-26-10-28-24l-16-109Z" fill="url(#cup)"/>
+  <path d="M295 178h23c23 0 34 28 20 47-8 12-23 17-44 17" stroke="#FFD0A5" stroke-width="12"/>
+  <path d="M186 134c-17-16 18-25 2-43m45 43c-17-16 18-25 2-43m45 43c-17-16 18-25 2-43" stroke="#FFE7CD" stroke-linecap="round" stroke-width="7" stroke-opacity=".82"/>
+  <path d="M153 294h160" stroke="#FFD0A5" stroke-linecap="round" stroke-width="8"/>
+  <text x="348" y="143" fill="#FFF8F0" font-family="Arial,sans-serif" font-size="27" font-weight="700">Java + Spring Boot</text>
+  <text x="350" y="177" fill="#F4D9C6" font-family="Arial,sans-serif" font-size="18">Build robust services</text>
+  <path d="M350 206h176" stroke="#F0C9AA" stroke-opacity=".42"/>
+  <text x="350" y="241" fill="#FFF0E5" font-family="Consolas,monospace" font-size="16">@SpringBoot</text>
+</svg>

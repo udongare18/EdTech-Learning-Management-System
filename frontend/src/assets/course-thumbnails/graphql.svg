@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs><linearGradient id="bg" x1="10" y1="22" x2="613" y2="345" gradientUnits="userSpaceOnUse"><stop stop-color="#352047"/><stop offset="1" stop-color="#65427A"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M18 0h604a18 18 0 0 1 18 18v324a18 18 0 0 1-18 18H18A18 18 0 0 1 0 342V18A18 18 0 0 1 18 0Z"/>
+  <circle cx="542" cy="71" r="113" fill="#E8C8F6" fill-opacity=".08"/>
+  <g stroke="#E4BDF6" stroke-opacity=".72" stroke-width="3"><path d="m123 178 65-93 111 15 59 93-64 91-116-12-55-94Z"/><path d="m123 178 176-78m-111-15 90 197m-155-104 235-1m-180 93 121-185m-121 185 180-92"/></g>
+  <g fill="#F1D8FF"><circle cx="123" cy="178" r="12"/><circle cx="188" cy="85" r="12"/><circle cx="299" cy="100" r="12"/><circle cx="358" cy="193" r="12"/><circle cx="294" cy="284" r="12"/><circle cx="178" cy="272" r="12"/></g>
+  <text x="399" y="141" fill="#FFF8FF" font-family="Arial,sans-serif" font-size="34" font-weight="700">GraphQL</text>
+  <text x="401" y="175" fill="#E8D8F0" font-family="Arial,sans-serif" font-size="18">Connected data APIs</text>
+  <path d="M401 204h174" stroke="#E4BDF6" stroke-opacity=".42"/>
+  <text x="401" y="239" fill="#F4EAF9" font-family="Consolas,monospace" font-size="16">{ data: precise }</text>
+</svg>

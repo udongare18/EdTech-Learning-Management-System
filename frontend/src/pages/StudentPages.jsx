@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import api, { getErrorMessage } from '../services/api.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { CourseCard } from './CoursePages.jsx';
+import CourseThumbnail from '../components/CourseThumbnail.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 import Icon from '../components/Icon.jsx';
 import Loading from '../components/Loading.jsx';
@@ -55,7 +56,7 @@ export function StudentDashboardPage() {
     <section>
       <div className="section-heading"><div><span className="eyebrow">KEEP YOUR MOMENTUM</span><h2>Continue learning</h2></div><Link className="text-link" to="/my-courses">See all courses <Icon name="arrow" size={16} /></Link></div>
       {data.courses.length ? <div className="student-course-grid">{data.courses.slice(0, 4).map(item => <article className="continue-card" key={item.course._id}>
-        <div className={`continue-art art-${Math.abs(String(item.course._id).charCodeAt(0) || 0) % 4}`}><span>{item.course.category?.slice(0, 1).toUpperCase()}</span></div>
+        <div className="continue-art"><CourseThumbnail course={item.course} /></div>
         <div className="continue-copy"><span className="card-kicker">{item.course.category}</span><h3>{item.course.title}</h3>{certificateData.certificates.some(certificate => String(certificate.course) === String(item.course._id)) && <span className="certificate-earned-badge">Certificate earned</span>}
           <div className="continue-progress-label"><span>{item.completedLessons} of {item.totalLessons} lessons</span><strong>{item.progress}%</strong></div>
           <div className="progress-track"><span style={{ width: `${item.progress}%` }} /></div>
@@ -96,7 +97,7 @@ export function MyCoursesPage() {
     <div className="tab-row" role="tablist" aria-label="Filter my courses">{[['all', 'All courses'], ['progress', 'In progress'], ['completed', 'Completed']].map(([value, label]) => <button key={value} role="tab" aria-selected={filter === value} className={filter === value ? 'active' : ''} onClick={() => setFilter(value)}>{label}</button>)}</div>
     <Notice message={error} />
     {loading ? <Loading label="Loading your courses…" /> : filtered.length ? <div className="student-course-grid">{filtered.map(item => <article className="continue-card" key={item.course._id}>
-      <div className={`continue-art art-${Math.abs(String(item.course._id).charCodeAt(0) || 0) % 4}`}><span>{item.course.category?.slice(0, 1).toUpperCase()}</span></div>
+      <div className="continue-art"><CourseThumbnail course={item.course} /></div>
       <div className="continue-copy"><span className="card-kicker">{item.course.category}</span><h3>{item.course.title}</h3>{certificateData.certificates.some(certificate => String(certificate.course) === String(item.course._id)) && <span className="certificate-earned-badge">Certificate earned</span>}<div className="continue-progress-label"><span>{item.completedLessons} of {item.totalLessons} lessons completed</span><strong>{item.progress}%</strong></div><div className="progress-track"><span style={{ width: `${item.progress}%` }} /></div><Link className="button button-primary small" to={`/courses/${item.course._id}/learning`}>{item.progress === 100 ? 'Review course' : item.progress ? 'Continue learning' : 'Start learning'} <Icon name="arrow" size={15} /></Link></div>
     </article>)}</div> : <EmptyState title={filter === 'all' ? 'No enrolled courses yet' : `No ${filter === 'completed' ? 'completed' : 'in-progress'} courses`} description="Explore the catalog to find your next course." action={<Link className="button button-primary" to="/courses">Explore courses</Link>} />}
   </section>;

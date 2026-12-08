@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import api, { getErrorMessage } from '../services/api.js';
 import { useAuth } from '../context/AuthContext.jsx';
+import CourseThumbnail from '../components/CourseThumbnail.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 import Icon from '../components/Icon.jsx';
 import Loading from '../components/Loading.jsx';
@@ -100,7 +101,7 @@ export function CourseDetailsPage() {
     <Link className="back-link" to="/courses">← Back to course catalog</Link>
     <div className="course-detail-layout">
       <article className="course-detail-main">
-        <div className="course-detail-art"><span>{course.category?.slice(0, 1).toUpperCase()}</span></div>
+        <div className="course-detail-art"><CourseThumbnail course={course} /></div>
         <div className="course-detail-copy"><span className="category-tag">{course.category}</span><h1>{course.title}</h1><p>{course.description}</p>
           <div className="course-detail-meta"><span><Icon name="users" /> {course.instructor?.name || 'Learnwell instructor'}</span><span><Icon name="book" /> {course.lessonCount ?? 0} lessons</span><span><Icon name="check" /> {course.quizCount ?? 0} quizzes</span></div>
         </div>
@@ -120,8 +121,8 @@ export function CourseDetailsPage() {
 
 export function CourseCard({ course, enrolled = false }) {
   return <article className="catalog-card">
-    <Link to={`/courses/${course._id}`} className={`catalog-card-art art-${Math.abs(String(course._id).charCodeAt(0) || 0) % 4}`} aria-label={`View ${course.title}`}>
-      <span>{course.category?.slice(0, 1).toUpperCase()}</span>
+    <Link to={`/courses/${course._id}`} className="catalog-card-art" aria-label={`View ${course.title}`}>
+      <CourseThumbnail course={course} />
       {enrolled && <span className="enrolled-chip"><Icon name="check" size={13} /> Enrolled</span>}
     </Link>
     <div className="catalog-card-body"><div className="card-kicker">{course.category}</div><h3><Link to={`/courses/${course._id}`}>{course.title}</Link></h3><p>{course.description}</p>
